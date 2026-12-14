@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CHAKRA LCA · India EV lifecycle and carbon-parity simulator</title>
+  <meta name="description" content="India-localized EV life-cycle assessment and carbon-parity simulator across 36 states and union territories and state DISCOMs.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="flagbar" aria-hidden="true"></div>
+  <div class="app">
+    <aside class="rail" id="rail" aria-label="Workspaces"></aside>
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+      <main id="view" tabindex="-1"></main>
+    </div>
+  </div>
+  <div id="tip" class="tip" role="tooltip" hidden></div>
+
+  <!-- Boundary geometry: 2011 Census district polygons dissolved to 36 states/UTs (generated, static). -->
+  <script src="india_map.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
